@@ -1,0 +1,11 @@
+{
+    "files.associations": {
+        "stdlib.h": "c",
+        "stdio.h": "c",
+        "triangle.h": "c",
+        "student.h": "c",
+        "assert.h": "c",
+        "ctype.h": "c",
+        "string.h": "c"
+    }
+}
